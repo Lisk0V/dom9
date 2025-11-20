@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "dom9", "dom9\dom9.csproj", "{B738A554-7E54-4EA8-ADF8-0909D246544A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "latypova", "latypova\latypova.csproj", "{1EDA6105-9CAA-4E8A-BF37-132552B1227B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B738A554-7E54-4EA8-ADF8-0909D246544A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B738A554-7E54-4EA8-ADF8-0909D246544A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B738A554-7E54-4EA8-ADF8-0909D246544A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B738A554-7E54-4EA8-ADF8-0909D246544A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1EDA6105-9CAA-4E8A-BF37-132552B1227B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1EDA6105-9CAA-4E8A-BF37-132552B1227B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1EDA6105-9CAA-4E8A-BF37-132552B1227B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1EDA6105-9CAA-4E8A-BF37-132552B1227B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {99857E23-5C0E-44BC-A314-183EF71F8B1E}
+	EndGlobalSection
+EndGlobal
